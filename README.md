@@ -1,80 +1,43 @@
 # Hi, I'm Kirstin Larson
-
-### Data Analytics | Business Intelligence | Digital Strategy
-
-I'm an Arizona State University student with a background in digital audiences, applied business data analytics, education, and operations.
-
-I'm passionate about transforming complex datasets into actionable insights that support business decisions, operational efficiency, and strategic growth.
-
----
-
-## Technical Skills
-
-### Data Analysis & Programming
-- SQL
-- Python
-- Microsoft Excel
-- Pandas & NumPy
-
-### Data Visualization & Business Intelligence
-- Tableau
-- Power BI
-- Looker Studio
-- Matplotlib
-
-### Digital Analytics
-- Google Analytics 4 (GA4)
-- Google Ads
-- Meta Ads
-- Campaign Performance Analysis
-
-### Analytical Methods
-- Data Cleaning & Transformation
-- Exploratory Data Analysis (EDA)
-- Statistical Analysis
-- KPI Development & Reporting
-- Data Modeling
-- Business Process Analysis
-
----
-
-## Analytics Portfolio
-
-| Project | Focus | Tools |
-|---|---|---|
-| Recreation Operations Analytics | Operational Efficiency & Resource Allocation | Excel, SQL, Python, Power BI |
-| Banking Customer Analytics | Customer Segmentation & Retention | SQL, Python, Tableau |
-| Soccer Performance Analytics | Player Performance & Recruitment | Python, SQL, Tableau |
-| Digital Marketing Analytics | Campaign Performance & Optimization | SQL, Excel, Looker Studio |
-| Coding Club Impact Analysis | Program Evaluation & Learning Outcomes | Excel, Python, Power BI |
-
-*Portfolio projects are currently in development.*
-
----
-
+ 
+I'm a senior at Arizona State University looking for an entry-level data analyst role. I use SQL, Python and Excel to answer practical business questions. I am based in Milwaukee, Wisconsin, open to relocation.
+ 
+## Featured project
+ 
+**What Drives Milwaukee Brewers Home Attendance?** (SQL, Python)
+ 
+I analyzed 80 home games from the 2026 season to find where attendance is weakest.
+ 
+- Monday to Thursday games averaged about 7,500 fewer fans than Friday to Sunday games.
+- April was the weakest month, at 28,196 fans per game.
+- **Recommendation:** focus promotions on Monday to Thursday games in April first.
+ 
+*Next up: retail and banking projects.*
+ 
+## Skills
+ 
+- **Analysis:** SQL, Python (pandas), Excel
+- **Visualization:** Tableau, Looker Studio, Matplotlib
+- **Marketing analytics:** Google Analytics 4, Google Ads
+ 
+## Experience
+ 
+- **Data Analytics Intern**, Milwaukee Recreation (2026)
+- **Digital Marketing Intern**, IKEA (2025)
+- **Paraprofessional**, Milwaukee Public Schools (since 2022)
+- **Founder**, TEAM CODE
+ 
+## Education
+ 
+**Arizona State University**, expected May 2027
+ 
+- BS, Digital Strategy and Audience Engagement
+- Certificate, Applied Business Data Analytics
+- Minor, Spanish Linguistics
+ 
 ## Certifications
-
+ 
 - Google Analytics Certification
 - Google Ads Search Certification
 - Google Ads Measurement Certification
-
----
-
-## Professional Interests
-
-- Data Analytics
-- Business Intelligence
-- Financial Analytics
-- Sports Analytics
-- Operations Analytics
-- Digital Marketing Analytics
-
----
-
-## Education
-
-**Arizona State University**
-
-- Bachelor of Science in Digital Audiences
-- Certificate in Applied Business Data Analytics
-- Minor in Spanish Linguistics
+ 
