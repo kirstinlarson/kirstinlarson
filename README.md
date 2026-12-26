@@ -4,7 +4,7 @@ I'm a senior at Arizona State University looking for an entry-level data analyst
  
 ## Featured project
  
-**What Drives Milwaukee Brewers Home Attendance?** (SQL, Python)
+**[What Drives Milwaukee Brewers Home Attendance?](https://github.com/kirstinlarson/brewers-attendance-sql)** (SQL, Python)
  
 I analyzed 80 home games from the 2026 season to find where attendance is weakest.
  
